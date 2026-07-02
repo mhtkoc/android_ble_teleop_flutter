@@ -1,0 +1,66 @@
+# GitHub-friendly .gitignore that keeps only core project files
+# Strategy: ignore everything, then whitelist core files and folders.
+
+# Ignore everything at repo root
+/*
+
+# Keep essential project files
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/pubspec.yaml
+!/pubspec.lock
+!/analysis_options.yaml
+
+# Keep main source directories and their contents
+!/lib/
+!/lib/**
+!/android/
+!/android/**
+!/ios/
+!/ios/**
+!/web/
+!/web/**
+!/windows/
+!/windows/**
+!/macos/
+!/macos/**
+!/linux/
+!/linux/**
+!/test/
+!/test/**
+!/assets/
+!/assets/**
+
+# Keep optional tooling directories you want in repo
+!/.github/
+!/.github/**
+!/tool/
+!/tool/**
+
+# Ignore common Flutter/Dart build and cache directories (already ignored by /*)
+# but leave patterns in case this file is reused elsewhere
+/.dart_tool/
+/build/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins
+
+# IDE/editor files
+.idea/
+*.iml
+/.vscode/
+
+# Local OS files
+.DS_Store
+Thumbs.db
+
+# Ignore ephemeral folders created by Flutter tooling (often large)
+/windows/**/ephemeral/
+/windows/**/ephemeral/**
+/ios/**/ephemeral/
+/macos/**/ephemeral/
+/linux/**/ephemeral/
+/**/ephemeral/
